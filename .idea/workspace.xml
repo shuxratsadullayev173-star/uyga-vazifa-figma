@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="a031a7fe-aeff-4824-a396-2af7e1f606a9" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.366822631786539" />
+      <entry key="MS500" value="2.4149530833164636" />
+      <entry key="S2" value="3.320875380234719" />
+      <entry key="S5" value="5.3355422431624895" />
+      <entry key="S10" value="7.065644235848775" />
+      <entry key="S30" value="8.923721469359277" />
+      <entry key="S60" value="10.33970351966255" />
+      <entry key="M2" value="13.178004608471165" />
+      <entry key="M5" value="18.771778764089632" />
+      <entry key="M10" value="25.53932531335572" />
+      <entry key="M15" value="30.80008291868394" />
+      <entry key="M30" value="40.01890553249408" />
+      <entry key="H1" value="47.185036230617655" />
+      <entry key="H2" value="53.01633153138947" />
+      <entry key="H4" value="97.48733280444351" />
+      <entry key="D1" value="995.5055802860015" />
+      <entry key="W1" value="1676.1184810546938" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.9266267400218862E-138" />
+      <entry key="S2" value="3.732949353841914E-35" />
+      <entry key="S5" value="1.8322215339184195E-14" />
+      <entry key="S10" value="1.6749367532964425E-7" />
+      <entry key="S30" value="0.008486977534468178" />
+      <entry key="S60" value="0.14409187221445405" />
+      <entry key="M2" value="0.7314953378031973" />
+      <entry key="M5" value="2.8445049552369213" />
+      <entry key="M10" value="6.118779726431358" />
+      <entry key="M15" value="8.523976534632173" />
+      <entry key="M30" value="12.430125482368204" />
+      <entry key="H1" value="15.278355865210122" />
+      <entry key="H2" value="17.17505189262867" />
+      <entry key="H4" value="22.826361221680994" />
+      <entry key="D1" value="110.765616291228" />
+      <entry key="W1" value="173.06306975533477" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.310280470084184" />
+      <entry key="MS500" value="2.3940346638440477" />
+      <entry key="S2" value="3.3129329154054883" />
+      <entry key="S5" value="5.329423930566022" />
+      <entry key="S10" value="7.061287699895251" />
+      <entry key="S30" value="8.929555729556323" />
+      <entry key="S60" value="10.47658652994778" />
+      <entry key="M2" value="13.894272327773242" />
+      <entry key="M5" value="21.594315605884997" />
+      <entry key="M10" value="31.633948487874626" />
+      <entry key="M15" value="39.30115044660912" />
+      <entry key="M30" value="52.43186410905221" />
+      <entry key="H1" value="62.45267615858971" />
+      <entry key="H2" value="70.18518698316592" />
+      <entry key="H4" value="120.30763399082169" />
+      <entry key="D1" value="1106.2610488649748" />
+      <entry key="W1" value="1849.179148653983" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="3LjNRM1dNJ3yShlJaNED57m6DIj" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "C:/Users/OneSmiLe/AppData/Roaming/JetBrains/WebStorm2026.2/scratches/rasm",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "settings.sync"
+  },
+  "keyToStringList": {
+    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
+      "HTML"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\OneSmiLe\AppData\Roaming\JetBrains\WebStorm2026.2\scratches\rasm" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\OneSmiLe\AppData\Roaming\JetBrains\WebStorm2026.2\scratches" />
+      <recent name="C:\Users\OneSmiLe\AppData\Roaming\JetBrains\WebStorm2026.2\scratches\rasm" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.11879.105" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a031a7fe-aeff-4824-a396-2af7e1f606a9" name="Changes" comment="" />
+      <created>1793963510402</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1793963510402</updated>
+      <workItem from="1793963511405" duration="5176000" />
+      <workItem from="1794022114477" duration="114000" />
+      <workItem from="1794061826754" duration="1893000" />
+      <workItem from="1794143362105" duration="3392000" />
+      <workItem from="1794150420384" duration="407000" />
+      <workItem from="1794222299151" duration="4475000" />
+      <workItem from="1794396245905" duration="5068000" />
+      <workItem from="1794500503962" duration="749000" />
+      <workItem from="1794569657351" duration="2591000" />
+      <workItem from="1794757705796" duration="1766000" />
+      <workItem from="1794816538080" duration="1156000" />
+      <workItem from="1794825958804" duration="391000" />
+      <workItem from="1794828432014" duration="2322000" />
+      <workItem from="1794930836860" duration="1628000" />
+      <workItem from="1795004528203" duration="1887000" />
+      <workItem from="1795106432028" duration="3410000" />
+      <workItem from="1795168930603" duration="57000" />
+      <workItem from="1795169959127" duration="518000" />
+      <workItem from="1795173314095" duration="4707000" />
+      <workItem from="1795269467890" duration="4528000" />
+      <workItem from="1795437086435" duration="737000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
