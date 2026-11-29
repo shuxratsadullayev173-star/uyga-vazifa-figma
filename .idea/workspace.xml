@@ -1,117 +1,131 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="a031a7fe-aeff-4824-a396-2af7e1f606a9" name="Changes" comment="" />
+    <list default="true" id="63189544-b4d2-4840-9d2c-11c79284a315" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/IMAGE.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/IMAGE1.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/IMAGE2.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/IMAGE3.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photo_10_2026-11-29_14-04-27.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photo_11_2026-11-29_14-04-27.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photo_12_2026-11-29_14-04-27.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photo_13_2026-11-29_14-04-27.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photo_14_2026-11-29_14-04-27.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photo_15_2026-11-29_14-04-27.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photo_16_2026-11-29_14-04-27.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photo_17_2026-11-29_14-04-27.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photo_18_2026-11-29_14-04-27.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photo_1_2026-11-29_14-04-27.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photo_2_2026-11-29_14-04-27.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photo_3_2026-11-29_14-04-27.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photo_4_2026-11-29_14-04-27.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photo_5_2026-11-29_14-04-27.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photo_6_2026-11-29_14-04-27.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photo_7_2026-11-29_14-04-27.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photo_8_2026-11-29_14-04-27.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photo_9_2026-11-29_14-04-27.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/new.html" beforeDir="false" afterPath="$PROJECT_DIR$/new.html" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
-  </component>
-  <component name="FileTemplateManagerImpl">
-    <option name="RECENT_TEMPLATES">
-      <list>
-        <option value="HTML File" />
-      </list>
-    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.366822631786539" />
-      <entry key="MS500" value="2.4149530833164636" />
-      <entry key="S2" value="3.320875380234719" />
-      <entry key="S5" value="5.3355422431624895" />
-      <entry key="S10" value="7.065644235848775" />
-      <entry key="S30" value="8.923721469359277" />
-      <entry key="S60" value="10.33970351966255" />
-      <entry key="M2" value="13.178004608471165" />
-      <entry key="M5" value="18.771778764089632" />
-      <entry key="M10" value="25.53932531335572" />
-      <entry key="M15" value="30.80008291868394" />
-      <entry key="M30" value="40.01890553249408" />
-      <entry key="H1" value="47.185036230617655" />
-      <entry key="H2" value="53.01633153138947" />
-      <entry key="H4" value="97.48733280444351" />
-      <entry key="D1" value="995.5055802860015" />
-      <entry key="W1" value="1676.1184810546938" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000000737" />
+      <entry key="S10" value="1.0000006319779282" />
+      <entry key="S30" value="1.0336251675178072" />
+      <entry key="S60" value="1.5849095427852928" />
+      <entry key="M2" value="3.7768978066026313" />
+      <entry key="M5" value="9.401429544287144" />
+      <entry key="M10" value="14.144383928816953" />
+      <entry key="M15" value="16.475519630565497" />
+      <entry key="M30" value="19.370182364478076" />
+      <entry key="H1" value="21.08038130694655" />
+      <entry key="H2" value="22.012195768470143" />
+      <entry key="H4" value="22.498856904658464" />
+      <entry key="D1" value="22.91544915276866" />
+      <entry key="W1" value="22.987895873571077" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.9266267400218862E-138" />
-      <entry key="S2" value="3.732949353841914E-35" />
-      <entry key="S5" value="1.8322215339184195E-14" />
-      <entry key="S10" value="1.6749367532964425E-7" />
-      <entry key="S30" value="0.008486977534468178" />
-      <entry key="S60" value="0.14409187221445405" />
-      <entry key="M2" value="0.7314953378031973" />
-      <entry key="M5" value="2.8445049552369213" />
-      <entry key="M10" value="6.118779726431358" />
-      <entry key="M15" value="8.523976534632173" />
-      <entry key="M30" value="12.430125482368204" />
-      <entry key="H1" value="15.278355865210122" />
-      <entry key="H2" value="17.17505189262867" />
-      <entry key="H4" value="22.826361221680994" />
-      <entry key="D1" value="110.765616291228" />
-      <entry key="W1" value="173.06306975533477" />
+      <entry key="MS500" value="3.494049207843201E-210" />
+      <entry key="S2" value="4.323468053186753E-53" />
+      <entry key="S5" value="1.133268719943222E-21" />
+      <entry key="S10" value="3.3664056795686743E-11" />
+      <entry key="S30" value="3.2289066067444825E-4" />
+      <entry key="S60" value="0.017969158596730345" />
+      <entry key="M2" value="0.13404909024954384" />
+      <entry key="M5" value="0.44761594476057726" />
+      <entry key="M10" value="0.6690410635832281" />
+      <entry key="M15" value="0.7649537584423769" />
+      <entry key="M30" value="0.8746163492882904" />
+      <entry key="H1" value="0.9352092542785763" />
+      <entry key="H2" value="0.9670621770489091" />
+      <entry key="H4" value="0.9833931955473911" />
+      <entry key="D1" value="0.997212850775657" />
+      <entry key="W1" value="0.9996013593987291" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.310280470084184" />
-      <entry key="MS500" value="2.3940346638440477" />
-      <entry key="S2" value="3.3129329154054883" />
-      <entry key="S5" value="5.329423930566022" />
-      <entry key="S10" value="7.061287699895251" />
-      <entry key="S30" value="8.929555729556323" />
-      <entry key="S60" value="10.47658652994778" />
-      <entry key="M2" value="13.894272327773242" />
-      <entry key="M5" value="21.594315605884997" />
-      <entry key="M10" value="31.633948487874626" />
-      <entry key="M15" value="39.30115044660912" />
-      <entry key="M30" value="52.43186410905221" />
-      <entry key="H1" value="62.45267615858971" />
-      <entry key="H2" value="70.18518698316592" />
-      <entry key="H4" value="120.30763399082169" />
-      <entry key="D1" value="1106.2610488649748" />
-      <entry key="W1" value="1849.179148653983" />
+      <entry key="MS100" value="1.8631093859381825E-4" />
+      <entry key="MS500" value="0.17949306382792943" />
+      <entry key="S2" value="0.6508964721620937" />
+      <entry key="S5" value="0.8421796964127203" />
+      <entry key="S10" value="0.917704075397449" />
+      <entry key="S30" value="1.0032345328599064" />
+      <entry key="S60" value="1.5538832400553158" />
+      <entry key="M2" value="3.804035674281572" />
+      <entry key="M5" value="9.72581962757161" />
+      <entry key="M10" value="14.72294217302358" />
+      <entry key="M15" value="17.17154434483437" />
+      <entry key="M30" value="20.205287513273536" />
+      <entry key="H1" value="21.994408924425134" />
+      <entry key="H2" value="22.96828748174032" />
+      <entry key="H4" value="23.476666883054477" />
+      <entry key="D1" value="23.91171758838817" />
+      <entry key="W1" value="23.987361973043974" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
-  &quot;associatedIndex&quot;: 5
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 6
 }</component>
-  <component name="ProjectId" id="3LjNRM1dNJ3yShlJaNED57m6DIj" />
+  <component name="ProjectId" id="3MlqS39YiHjx5pvgLX0W81E3oF1" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "javascript.preferred.runtime.type.id": "node",
-    "last_opened_file_path": "C:/Users/OneSmiLe/AppData/Roaming/JetBrains/WebStorm2026.2/scratches/rasm",
     "node.js.detected.package.jshint": "true",
     "node.js.selected.package.jshint": "",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "settings.sync"
-  },
-  "keyToStringList": {
-    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
-      "HTML"
-    ]
+    "nodejs_package_manager_path": "npm"
   }
 }]]></component>
   <component name="RecentsManager">
-    <key name="CopyFile.RECENT_KEYS">
-      <recent name="C:\Users\OneSmiLe\AppData\Roaming\JetBrains\WebStorm2026.2\scratches\rasm" />
-    </key>
     <key name="MoveFile.RECENT_KEYS">
-      <recent name="C:\Users\OneSmiLe\AppData\Roaming\JetBrains\WebStorm2026.2\scratches" />
-      <recent name="C:\Users\OneSmiLe\AppData\Roaming\JetBrains\WebStorm2026.2\scratches\rasm" />
+      <recent name="C:\Users\OneSmiLe\WebstormProjects\frontend" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -123,32 +137,14 @@
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="a031a7fe-aeff-4824-a396-2af7e1f606a9" name="Changes" comment="" />
-      <created>1793963510402</created>
+      <changelist id="63189544-b4d2-4840-9d2c-11c79284a315" name="Changes" comment="" />
+      <created>1795935504722</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1793963510402</updated>
-      <workItem from="1793963511405" duration="5176000" />
-      <workItem from="1794022114477" duration="114000" />
-      <workItem from="1794061826754" duration="1893000" />
-      <workItem from="1794143362105" duration="3392000" />
-      <workItem from="1794150420384" duration="407000" />
-      <workItem from="1794222299151" duration="4475000" />
-      <workItem from="1794396245905" duration="5068000" />
-      <workItem from="1794500503962" duration="749000" />
-      <workItem from="1794569657351" duration="2591000" />
-      <workItem from="1794757705796" duration="1766000" />
-      <workItem from="1794816538080" duration="1156000" />
-      <workItem from="1794825958804" duration="391000" />
-      <workItem from="1794828432014" duration="2322000" />
-      <workItem from="1794930836860" duration="1628000" />
-      <workItem from="1795004528203" duration="1887000" />
-      <workItem from="1795106432028" duration="3410000" />
-      <workItem from="1795168930603" duration="57000" />
-      <workItem from="1795169959127" duration="518000" />
-      <workItem from="1795173314095" duration="4707000" />
-      <workItem from="1795269467890" duration="4528000" />
-      <workItem from="1795437086435" duration="737000" />
+      <updated>1795935504722</updated>
+      <workItem from="1795935507750" duration="1859000" />
+      <workItem from="1795942921098" duration="259000" />
+      <workItem from="1795943220079" duration="62000" />
     </task>
     <servers />
   </component>
