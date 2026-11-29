@@ -2,33 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="63189544-b4d2-4840-9d2c-11c79284a315" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/IMAGE.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/IMAGE1.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/IMAGE2.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/IMAGE3.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photo_10_2026-11-29_14-04-27.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photo_11_2026-11-29_14-04-27.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photo_12_2026-11-29_14-04-27.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photo_13_2026-11-29_14-04-27.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photo_14_2026-11-29_14-04-27.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photo_15_2026-11-29_14-04-27.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photo_16_2026-11-29_14-04-27.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photo_17_2026-11-29_14-04-27.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photo_18_2026-11-29_14-04-27.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photo_1_2026-11-29_14-04-27.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photo_2_2026-11-29_14-04-27.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photo_3_2026-11-29_14-04-27.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photo_4_2026-11-29_14-04-27.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photo_5_2026-11-29_14-04-27.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photo_6_2026-11-29_14-04-27.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photo_7_2026-11-29_14-04-27.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photo_8_2026-11-29_14-04-27.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photo_9_2026-11-29_14-04-27.jpg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/new.html" beforeDir="false" afterPath="$PROJECT_DIR$/new.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -109,20 +83,20 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "javascript.preferred.runtime.type.id": "node",
-    "node.js.detected.package.jshint": "true",
-    "node.js.selected.package.jshint": "",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\OneSmiLe\WebstormProjects\frontend" />
@@ -145,6 +119,7 @@
       <workItem from="1795935507750" duration="1859000" />
       <workItem from="1795942921098" duration="259000" />
       <workItem from="1795943220079" duration="62000" />
+      <workItem from="1795949624255" duration="392000" />
     </task>
     <servers />
   </component>
