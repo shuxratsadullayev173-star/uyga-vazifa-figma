@@ -1,0 +1,147 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    width: 1440px;
+    height: 5944px;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+    margin: 0 auto;
+}
+.header {
+    position: sticky;
+    top: 0;
+}
+.Panel {
+    max-width: 1440px;
+    height: 81px;
+    background-color: black;
+    justify-content: space-between;
+    display: flex;
+}
+.Asosiy {
+    max-width: 1440px;
+    height: 732px;
+    background-color: #FF7143;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.PanelQutiChiziq {
+    width: 1px;
+    height: 80px;
+    background-color: gray;
+}
+.PanelChiziq2 {
+    display: flex;
+    width: 1px;
+    height: 80px;
+    background-color: gray;
+    margin-left: 335px;
+}
+.PanelQutiRasm {
+    display: flex;
+    height: 36px;
+}
+.PanelQuti {
+    padding-left: 80px;
+    max-width: 328px;
+    height: 80px;
+    display: flex;
+    gap: 32px;
+    align-items: center;
+
+}
+.Blanko_template {
+    display: flex;
+    width: 1100px;
+    height: 732px;
+    left: 80px;
+}
+.panel_email {
+    max-width: 151px;
+    height: 22px;
+    color: white;
+    background-color: gray;
+    border-radius: 4px;
+    padding-right: 5px;
+    padding-left: 5px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+.Blanko_template_main {
+    padding-top: 100px;
+    padding-left: 118px;
+    width: 632px;
+    height: 230px;
+    align-items: center;
+    justify-content: center;
+}
+.Blanko_text {
+    font-weight: 700;
+    font-size: 72px;
+}
+.Blanko_lorem {
+    text-align: center;
+    width: 500px;
+    font-weight: 400;
+    padding: 27px 16px 22px 15px;
+
+}
+.Purchase_template_black {
+    font-weight: 700;
+    font-size: 18px;
+    border: none;
+    outline: none;
+    background-color: black;
+    color: white;
+    width: 226px;
+    height: 64px;
+    border-radius: 3px;
+}
+.Purchase_template_black:hover {
+    background-color: white;
+    color: black;
+}
+.Purchase_template_white {
+    border: none;
+    font-size: 18px;
+    font-weight: 700;
+    outline: none;
+    background-color: white;
+    color: black;
+    width: 226px;
+    height: 64px;
+    border-radius: 3px;
+}
+.Purchase_template_white:hover {
+    background-color: black;
+    color: white;
+}
+.blanko_img {
+    width: 497px;
+    height: 892px;
+    top: -128px;
+    left: 863px;
+    right: 80px;
+}
+.Blanko_star {
+    bottom: 220px;
+    top: 120px;
+    left: 245px;
+}
+.text {
+    font-size: 20px;
+}
+.Blanko_bottom  {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding-top: 160px;
+    width: 450px;
+    height: 142px;
+    padding-left: 118px;
+}
